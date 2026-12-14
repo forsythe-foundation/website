@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Forsythe Foundation</title>
+<style>
+  body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: #f6f4ee; color: #2b2b2b; }
+  main { max-width: 34rem; margin: 0 auto; padding: 4rem 1.5rem; }
+  h1 { font-size: 1.8rem; margin: 0 0 .5rem; }
+  p { line-height: 1.5; }
+  table { width: 100%; border-collapse: collapse; margin-top: 2rem; font-family: Consolas, Menlo, monospace; font-size: .85rem; }
+  th, td { text-align: left; padding: .5rem .25rem; border-bottom: 1px solid #d8d3c4; vertical-align: top; }
+  th { width: 9rem; font-weight: normal; color: #6b6657; }
+  .pass { color: #1d6b34; font-weight: bold; }
+  .fail { color: #a3261c; font-weight: bold; }
+  small { color: #6b6657; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Forsythe Foundation</h1>
+  <p>Our website is coming soon.</p>
+
+  <!-- Temporary DNS test panel. Delete this whole file when the real site is uploaded. -->
+  <table id="checks">
+    <tr><th>Test page</th><td>IT DNS test, v1</td></tr>
+    <tr><th>Address</th><td id="addr">needs JavaScript</td></tr>
+    <tr><th>Domain</th><td id="dom">needs JavaScript</td></tr>
+    <tr><th>HTTPS</th><td id="tls">needs JavaScript</td></tr>
+    <tr><th>Loaded</th><td id="when">needs JavaScript</td></tr>
+  </table>
+  <p><small>Temporary page used to confirm the domain is pointed correctly.</small></p>
+</main>
+<script>
+  // Change this if the domain is different.
+  var EXPECTED = "theforsythefoundation.org";
+
+  var host = location.hostname.toLowerCase();
+  function set(id, ok, text) {
+    var el = document.getElementById(id);
+    el.textContent = (ok ? "PASS  " : "FAIL  ") + text;
+    el.className = ok ? "pass" : "fail";
+  }
+  document.getElementById("addr").textContent = location.href;
+  if (host === EXPECTED) {
+    set("dom", true, "serving on " + host);
+  } else if (host === "www." + EXPECTED) {
+    set("dom", false, "still on www, the redirect to the bare domain did not happen");
+  } else {
+    set("dom", false, "serving on " + host + ", expected " + EXPECTED);
+  }
+  set("tls", location.protocol === "https:", location.protocol === "https:" ? "secure connection" : "loaded over plain http");
+  document.getElementById("when").textContent = new Date().toString();
+</script>
+</body>
+</html>
