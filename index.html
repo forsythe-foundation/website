@@ -1,58 +1,155 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>The Forsythe Foundation</title>
-<style>
-  body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: #f6f4ee; color: #2b2b2b; }
-  main { max-width: 34rem; margin: 0 auto; padding: 4rem 1.5rem; }
-  h1 { font-size: 1.8rem; margin: 0 0 .5rem; }
-  p { line-height: 1.5; }
-  table { width: 100%; border-collapse: collapse; margin-top: 2rem; font-family: Consolas, Menlo, monospace; font-size: .85rem; }
-  th, td { text-align: left; padding: .5rem .25rem; border-bottom: 1px solid #d8d3c4; vertical-align: top; }
-  th { width: 9rem; font-weight: normal; color: #6b6657; }
-  .pass { color: #1d6b34; font-weight: bold; }
-  .fail { color: #a3261c; font-weight: bold; }
-  small { color: #6b6657; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="The Forsythe Foundation is a family charitable foundation guided by Christian faith and a commitment to serving others.">
+  <title>Forsythe Foundation | Finalist Preview</title>
+  <link rel="icon" href="assets/monogram.png">
+  <link rel="stylesheet" href="site.css">
 </head>
-<body>
-<main>
-  <h1>The Forsythe Foundation</h1>
-  <p>Our website is coming soon.</p>
+<body data-design="foothills">
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- Temporary DNS test panel. Delete this whole file when the real site is uploaded. -->
-  <table id="checks">
-    <tr><th>Test page</th><td>IT DNS test, v1</td></tr>
-    <tr><th>Address</th><td id="addr">needs JavaScript</td></tr>
-    <tr><th>Domain</th><td id="dom">needs JavaScript</td></tr>
-    <tr><th>HTTPS</th><td id="tls">needs JavaScript</td></tr>
-    <tr><th>Loaded</th><td id="when">needs JavaScript</td></tr>
-  </table>
-  <p><small>Temporary page used to confirm the domain is pointed correctly.</small></p>
-</main>
-<script>
-  // Change this if the domain is different.
-  var EXPECTED = "theforsythefoundation.org";
+  <aside class="preview-note" aria-label="Preview notice">
+    <div>Forsythe Foundation <span>Finalist preview</span></div>
+  </aside>
 
-  var host = location.hostname.toLowerCase();
-  function set(id, ok, text) {
-    var el = document.getElementById(id);
-    el.textContent = (ok ? "PASS  " : "FAIL  ") + text;
-    el.className = ok ? "pass" : "fail";
-  }
-  document.getElementById("addr").textContent = location.href;
-  if (host === EXPECTED) {
-    set("dom", true, "serving on " + host);
-  } else if (host === "www." + EXPECTED) {
-    set("dom", false, "still on www, the redirect to the bare domain did not happen");
-  } else {
-    set("dom", false, "serving on " + host + ", expected " + EXPECTED);
-  }
-  set("tls", location.protocol === "https:", location.protocol === "https:" ? "secure connection" : "loaded over plain http");
-  document.getElementById("when").textContent = new Date().toString();
-</script>
+  <header class="masthead" id="home">
+    <div class="mast-inner">
+      <a class="brand" href="#home" aria-label="Forsythe Foundation home">
+        <img src="assets/monogram.png" width="317" height="323" alt="">
+        <span>Forsythe <small>Foundation</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#purpose">Mission &amp; vision</a>
+        <a href="#inspiration">Our inspiration</a>
+        <a href="#family">Family legacy</a>
+        <a href="#requests">Requests</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">Boise, Idaho · Treasure Valley</p>
+        <h1 id="hero-title">A family tradition<br>of giving</h1>
+        <p class="intro">The Forsythe Foundation is a family charitable foundation guided by Christian faith and a commitment to serving others.</p>
+        <a class="hero-link" href="#purpose">Explore our mission</a>
+      </div>
+      <figure class="landscape">
+        <img src="assets/foothills.webp" width="762" height="506" alt="A trail winding through Idaho foothills and wildflowers">
+      </figure>
+    </section>
+
+    <section id="purpose" class="purpose" aria-label="Mission and vision">
+      <div class="purpose-inner">
+        <article>
+          <h2>Our mission</h2>
+          <p>To serve as the hands and feet of Jesus by uplifting individuals, families, communities and organizations in need through grace-filled giving.</p>
+        </article>
+        <article>
+          <h2>Our vision</h2>
+          <p>Where individuals, families and communities are restored and thriving through a lasting movement fueled by faith-driven generosity and grace.</p>
+        </article>
+        <p class="draft-note">Mission and vision are pending final approval.</p>
+      </div>
+    </section>
+
+    <section class="story-section" id="inspiration">
+      <div class="story-inner">
+        <div class="section-heading">
+          <p class="eyebrow">Our inspiration</p>
+          <h2>Blessed to be a blessing</h2>
+        </div>
+        <div class="story-copy">
+          <p>Our constant prayer has been to find ways to bless others as God has blessed us. The Forsythe Foundation is a tangible way to do that while being good stewards of what God has entrusted to us.</p>
+          <p>We also desire to encourage a heart of giving among the employees of our companies and to lead by example, fostering a culture of generosity, compassion and service to others.</p>
+          <p>Through the foundation, we hope to put our faith into action and reflect the love and grace of Jesus Christ.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="family-section" id="family">
+      <div class="family-inner">
+        <div class="section-heading family-heading">
+          <p class="eyebrow">Family legacy</p>
+          <h2>Generosity across generations</h2>
+          <p>Darol Forsythe was John’s father and Mike and Jen’s grandfather. He and John started the companies that now make the foundation’s giving possible. Darol, who passed away in 2017, is remembered for his generous heart and remains an important part of the family’s vision for its legacy.</p>
+        </div>
+
+        <div class="family-gallery">
+          <figure class="family-card darol-card">
+            <img src="assets/darol-forsythe.webp" width="1203" height="1536" alt="Darol Forsythe wearing a cowboy hat and sunglasses">
+            <figcaption><strong>Darol Forsythe</strong><span>A legacy of giving</span></figcaption>
+          </figure>
+          <figure class="family-card">
+            <img src="assets/john-sue-forsythe.webp" width="2048" height="1638" alt="John and Sue Forsythe">
+            <figcaption><strong>John and Sue Forsythe</strong></figcaption>
+          </figure>
+          <figure class="family-card">
+            <div class="family-photo mike-family-photo">
+              <img src="assets/mike-ginger-family.webp" width="1024" height="1536" alt="Mike and Ginger Forsythe with their children and horses">
+            </div>
+            <figcaption><strong>Mike and Ginger Forsythe and family</strong></figcaption>
+          </figure>
+          <figure class="family-card">
+            <div class="family-photo jen-family-photo">
+              <img src="assets/jen-bills-family.webp" width="1600" height="1200" alt="Andrew and Jen Bills with their family">
+            </div>
+            <figcaption><strong>Andrew and Jen Bills and family</strong></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="leadership" class="leadership">
+      <div class="leaders-inner">
+        <div class="leaders-copy">
+          <p class="eyebrow">Stewardship</p>
+          <h2>Foundation leadership</h2>
+          <ul class="people">
+            <li><strong><a href="mailto:ginger@theforsythefoundation.org">Ginger Forsythe</a></strong><span>Executive Director and primary point of contact</span></li>
+            <li><strong>Mike Forsythe</strong><span>Board Member</span></li>
+            <li><strong>Jen Bills</strong><span>Board Member</span></li>
+            <li><strong>John Forsythe</strong><span>Board Member</span></li>
+          </ul>
+        </div>
+        <div class="leadership-mark" aria-hidden="true">
+          <img src="assets/logo.png" width="612" height="511" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section class="requests" id="requests">
+      <div class="requests-inner">
+        <div>
+          <p class="eyebrow">Charitable giving requests</p>
+          <h2>Seeking support?</h2>
+        </div>
+        <div>
+          <p>The Forsythe Foundation welcomes charitable giving requests from those seeking support.</p>
+          <p>Each request will be thoughtfully reviewed by our Executive Director to determine eligibility and alignment with the foundation’s charitable giving guidelines.</p>
+          <p>To submit a request or learn more, please contact Ginger at <a href="mailto:ginger@theforsythefoundation.org">ginger@theforsythefoundation.org</a>.</p>
+          <a class="request-button" href="mailto:ginger@theforsythefoundation.org?subject=Charitable%20Giving%20Request">Submit a Charitable Request</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="contact-inner">
+        <h2>Contact</h2>
+        <div>
+          <p><strong>Ginger Forsythe</strong><br>Executive Director and primary point of contact</p>
+          <p class="contact-links"><a href="mailto:ginger@theforsythefoundation.org">ginger@theforsythefoundation.org</a><br><a href="tel:+15094994541">(509) 499-4541</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><img src="assets/monogram.png" width="32" height="32" alt=""> <span>Forsythe Foundation · Boise, Idaho</span></footer>
 </body>
 </html>
